@@ -3,6 +3,8 @@ A secure iOS application for university exam attendance verification using facia
 
 A secure university attendance iOS application designed to streamline exam check-ins. The application provides dedicated interfaces for both students and teachers, utilizing device camera hardware to capture face photos for verification and attendance tracking.
 
+> 🚧 **Work in progress:** the student interface and the AI face-recognition model are still being integrated. This iOS app is a rebuild of my graduation project, originally built as a web platform.
+
 ## Features
 
 * **Role-Based Access:** Separate, secure user flows for Students, Teachers, and Administrators.
@@ -24,4 +26,4 @@ A secure university attendance iOS application designed to streamline exam check
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/Face-Verified-Exam-Attendance-System-ios.git](https://github.com/YOUR_USERNAME/Face-Verified-Exam-Attendance-System-ios.git)
+   git clone https://github.com/ahmadmhussein/Face-Verified-Exam-Attendance-System-ios.git
